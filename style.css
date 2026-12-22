@@ -209,3 +209,151 @@ footer p {
     }
 }
 
+
+
+/* Contact Page */
+.contact {
+    background-color: #e8f0e9;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.contact h2 {
+    color: #174d35;
+    font-size: 30px;
+}
+
+.contact h3 {
+    color: #174d35;
+    font-size: 22px;
+    margin-top: 30px;
+}
+
+.contact p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin: 10px auto;
+}
+
+
+
+@media (max-width: 600px) {
+
+    .contact {
+        padding: 30px 15px;
+    }
+
+    .contact h2 {
+        font-size: 24px;
+    }
+
+    .contact h3 {
+        font-size: 20px;
+    }
+
+    .contact p {
+        font-size: 15px;
+    }
+
+    .contact-form {
+        padding: 18px;
+    }
+
+    .contact-form button {
+        width: 100%;
+    }
+}
+
+
+
+
+/* Gallery Introduction */
+.gallery-intro {
+    background-color: #e8f0e9;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.gallery-intro h2 {
+    color: #174d35;
+    font-size: 30px;
+}
+
+.gallery-intro p {
+    max-width: 900px;
+    margin: 20px auto;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* Gallery Sections */
+.gallery-section {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #f7f8f4;
+}
+
+.gallery-section h2 {
+    color: #174d35;
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+
+/* Gallery Images */
+.gallery-section img {
+    width: 400px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    margin: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Gallery Videos */
+.gallery-section video {
+    width: 400px;
+    max-width: 100%;
+    border-radius: 12px;
+    margin: 10px;
+}
+
+/* Image Captions */
+.gallery-section p,
+.gallery-section figcaption {
+    color: #174d35;
+    font-size: 17px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* Gallery Responsive Design */
+@media (max-width: 600px) {
+
+    .gallery-intro {
+        padding: 25px 15px;
+    }
+
+    .gallery-intro h2 {
+        font-size: 24px;
+    }
+
+    .gallery-intro p {
+        font-size: 15px;
+    }
+
+    .gallery-section {
+        padding: 25px 10px;
+    }
+
+    .gallery-section h2 {
+        font-size: 22px;
+    }
+
+    .gallery-section img,
+    .gallery-section video {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        margin: 10px 0;
+    }
+}
